@@ -1,4 +1,4 @@
-# 🌏 Trevia — Your AI-Powered Indian Travel Companion
+# 🌏 Trevia: Your AI-Powered Indian Travel Companion
 
 > Plan smarter, explore deeper, and travel India like never before.
 
@@ -17,7 +17,7 @@
 
 ## 📖 About
 
-**Trevia** is an AI-powered travel planning platform built specifically for exploring India. It combines local cultural insights with smart technology to help travelers discover, plan, and experience India's incredible diversity — from the deserts of Rajasthan to the backwaters of Kerala.
+**Trevia** is an AI-powered travel planning platform built specifically for exploring India. It combines local cultural insights with smart technology to help travelers discover, plan, and experience India's incredible diversity: from the deserts of Rajasthan to the backwaters of Kerala.
 
 ---
 
@@ -38,21 +38,21 @@
 
 Choose your vibe and Trevia tailors the experience:
 
-- 🧗 **Adventure** — Thrilling outdoor activities
-- 🎭 **Culture** — Traditions, arts, and history
-- 🧘 **Relaxation** — Peaceful retreats and wellness
-- 🕌 **Spiritual** — Sacred sites and mindful journeys
+- 🧗 **Adventure**: Thrilling outdoor activities
+- 🎭 **Culture**: Traditions, arts, and history
+- 🧘 **Relaxation**: Peaceful retreats and wellness
+- 🕌 **Spiritual**: Sacred sites and mindful journeys
 
 ---
 
 ## 🏙️ Featured Destinations
 
-- **Rajasthan** — Royal heritage, forts, and the Thar Desert
-- **Kerala** — Serene backwaters and lush landscapes
-- **Himachal Pradesh** — Himalayan peaks and charming hill stations
-- **Goa** — Pristine beaches and vibrant nightlife
-- **Karnataka** — Ancient temples and tech hubs
-- **Madhya Pradesh** — Wildlife safaris and historical monuments
+- **Rajasthan**: Royal heritage, forts, and the Thar Desert
+- **Kerala**: Serene backwaters and lush landscapes
+- **Himachal Pradesh**: Himalayan peaks and charming hill stations
+- **Goa**: Pristine beaches and vibrant nightlife
+- **Karnataka**: Ancient temples and tech hubs
+- **Madhya Pradesh**: Wildlife safaris and historical monuments
 
 ---
 
@@ -151,4 +151,4 @@ Built with ❤️ by **Harshith Kumar**
 
 ---
 
-> *"Not all those who wander are lost."* — J.R.R. Tolkien
+> *"Not all those who wander are lost."*: J.R.R. Tolkien
